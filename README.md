@@ -1,4 +1,4 @@
-# i am frogscooper
+# hi, i'm frogscooper
 
 CS student and open source contributor. I'm primarily interested in ML, but tons of things are cool to me.
 

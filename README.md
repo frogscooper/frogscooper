@@ -2,7 +2,7 @@
 
 CS student and open source contributor. I'm primarily interested in ML, but tons of things are cool to me.
 
-**currently** · preparing wattdog for first release & studying for finals  
+**currently** · preparing [wattdog](https://github.com/frogscooper/wattdog) for first release & studying for finals  
 **stack** · Rust · TypeScript · Python  
 **looking for** · SWE internship
 
